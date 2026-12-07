@@ -1,0 +1,6 @@
+framework module Pods_ContractWriterUserTests {
+  umbrella header "Pods-ContractWriterUserTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

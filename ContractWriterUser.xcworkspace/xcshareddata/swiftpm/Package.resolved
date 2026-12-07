@@ -1,0 +1,24 @@
+{
+  "originHash" : "20df165ffd76c581cd3ceccf880323a71fb175bc426ba6e5fee4a57d054bc9c8",
+  "pins" : [
+    {
+      "identity" : "bryxbanner",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/bryx-inc/BRYXBanner.git",
+      "state" : {
+        "revision" : "1d00ffc19c379253712a5792a7f5121fa0d66243",
+        "version" : "0.8.5"
+      }
+    },
+    {
+      "identity" : "sdwebimage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/SDWebImage.git",
+      "state" : {
+        "revision" : "36e79ba485e9bb4d3cd4e3318908866dac5e7b51",
+        "version" : "5.21.5"
+      }
+    }
+  ],
+  "version" : 3
+}

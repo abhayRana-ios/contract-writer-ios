@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Regular.ttf">
+            <string>Poppins-Regular</string>
+        </array>
+        <array key="Poppins-SemiBold.ttf">
+            <string>Poppins-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="DeletePopUpVC" customModule="LTLC" customModuleProvider="target">
+            <connections>
+                <outlet property="imgDelete" destination="HkC-sx-bj2" id="xEr-Fe-TG5"/>
+                <outlet property="lblDescription" destination="2Gr-ds-bNF" id="r4o-c3-td9"/>
+                <outlet property="lblTitle" destination="vFG-7J-dDe" id="kWw-ua-Mjm"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cjd-5C-cK2">
+                    <rect key="frame" x="40" y="312.33333333333331" width="313" height="252.33333333333331"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Delete Account" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vFG-7J-dDe">
+                            <rect key="frame" x="18" y="63" width="277" height="33.666666666666657"/>
+                            <fontDescription key="fontDescription" name="Poppins-SemiBold" family="Poppins SemiBold" pointSize="24"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Are you sure you want to delete Account." textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2Gr-ds-bNF">
+                            <rect key="frame" x="18" y="101.66666666666669" width="277" height="50.666666666666657"/>
+                            <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="18"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Y3N-no-ylz">
+                            <rect key="frame" x="18" y="177.33333333333337" width="277" height="52"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="xQg-fj-rNY">
+                                    <rect key="frame" x="0.0" y="0.0" width="133.66666666666666" height="52"/>
+                                    <color key="backgroundColor" name="AppColor"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal">
+                                        <attributedString key="attributedTitle">
+                                            <fragment content="Yes">
+                                                <attributes>
+                                                    <color key="NSColor" red="0.99999600649999998" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                    <font key="NSFont" size="17" name="Poppins-SemiBold"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="10"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="btnYesAction:" destination="-1" eventType="touchUpInside" id="gwB-rg-ePc"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" hasAttributedTitle="YES" translatesAutoresizingMaskIntoConstraints="NO" id="vMY-N0-QLW">
+                                    <rect key="frame" x="143.66666666666663" y="0.0" width="133.33333333333337" height="52"/>
+                                    <color key="backgroundColor" red="0.83470803500000001" green="0.81899189949999995" blue="0.85083991290000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal">
+                                        <attributedString key="attributedTitle">
+                                            <fragment content="No">
+                                                <attributes>
+                                                    <color key="NSColor" systemColor="viewFlipsideBackgroundColor"/>
+                                                    <font key="NSFont" size="17" name="Poppins-SemiBold"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                    </state>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="isRounded" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                            <real key="value" value="10"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="btnNoAction:" destination="-1" eventType="touchUpInside" id="veY-oF-LZG"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="52" id="rPa-xB-uZF"/>
+                            </constraints>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="2Gr-ds-bNF" firstAttribute="top" secondItem="vFG-7J-dDe" secondAttribute="bottom" constant="5" id="1J7-ee-DzT"/>
+                        <constraint firstItem="vFG-7J-dDe" firstAttribute="leading" secondItem="2Gr-ds-bNF" secondAttribute="leading" id="2Qw-dM-OYs"/>
+                        <constraint firstItem="2Gr-ds-bNF" firstAttribute="leading" secondItem="cjd-5C-cK2" secondAttribute="leading" constant="18" id="Cdj-p0-sEE"/>
+                        <constraint firstItem="vFG-7J-dDe" firstAttribute="top" secondItem="cjd-5C-cK2" secondAttribute="top" constant="63" id="OXC-YB-6hg"/>
+                        <constraint firstItem="Y3N-no-ylz" firstAttribute="top" secondItem="2Gr-ds-bNF" secondAttribute="bottom" constant="25" id="Ox6-Bb-4zA"/>
+                        <constraint firstItem="Y3N-no-ylz" firstAttribute="trailing" secondItem="2Gr-ds-bNF" secondAttribute="trailing" id="PF6-uP-jiL"/>
+                        <constraint firstItem="vFG-7J-dDe" firstAttribute="trailing" secondItem="2Gr-ds-bNF" secondAttribute="trailing" id="Pdk-as-fFp"/>
+                        <constraint firstAttribute="bottom" secondItem="Y3N-no-ylz" secondAttribute="bottom" constant="23" id="Wdz-4m-5j0"/>
+                        <constraint firstAttribute="trailing" secondItem="2Gr-ds-bNF" secondAttribute="trailing" constant="18" id="ald-MF-vEg"/>
+                        <constraint firstItem="Y3N-no-ylz" firstAttribute="leading" secondItem="2Gr-ds-bNF" secondAttribute="leading" id="zow-jG-uUH"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <real key="value" value="16"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </view>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="deleteIcon" translatesAutoresizingMaskIntoConstraints="NO" id="HkC-sx-bj2">
+                    <rect key="frame" x="146" y="262.33333333333331" width="101" height="100"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="100" id="IJ6-bw-DZf"/>
+                    </constraints>
+                </imageView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="0.39481393914473684" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="cjd-5C-cK2" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="200" id="55K-ZY-5Q6">
+                    <variation key="heightClass=regular-widthClass=compact" constant="40"/>
+                </constraint>
+                <constraint firstItem="cjd-5C-cK2" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="5ld-od-5mi"/>
+                <constraint firstItem="HkC-sx-bj2" firstAttribute="top" secondItem="cjd-5C-cK2" secondAttribute="top" constant="-50" id="l44-Zs-vgV"/>
+                <constraint firstItem="HkC-sx-bj2" firstAttribute="centerX" secondItem="cjd-5C-cK2" secondAttribute="centerX" id="rDb-1b-FtZ"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="cjd-5C-cK2" secondAttribute="trailing" constant="200" id="vOv-fX-wjB">
+                    <variation key="heightClass=regular-widthClass=compact" constant="40"/>
+                </constraint>
+            </constraints>
+            <point key="canvasLocation" x="52.671755725190835" y="-11.267605633802818"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="deleteIcon" width="101" height="101"/>
+        <namedColor name="AppColor">
+            <color red="0.16078431372549021" green="0.0" blue="0.49411764705882355" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="viewFlipsideBackgroundColor">
+            <color red="0.12156862745098039" green="0.12941176470588237" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

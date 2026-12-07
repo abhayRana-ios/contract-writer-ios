@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="25098" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25073"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Poppins-Medium.ttf">
+            <string>Poppins-Medium</string>
+        </array>
+        <array key="Poppins-Regular.ttf">
+            <string>Poppins-Regular</string>
+        </array>
+        <array key="Poppins-SemiBold.ttf">
+            <string>Poppins-SemiBold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="214" id="KGk-i7-Jjw" customClass="ContractTVC" customModule="ContractWriterUser" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="466" height="214"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="466" height="214"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="6Qi-5h-H3u">
+                        <rect key="frame" x="0.0" y="10" width="466" height="169.33333333333334"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="# 1234" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SSY-XC-9ax">
+                                <rect key="frame" x="30.000000000000004" y="15.000000000000002" width="53.333333333333343" height="22.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Poppins-SemiBold" family="Poppins SemiBold" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Paid" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zEe-8t-Tcq">
+                                <rect key="frame" x="405.33333333333331" y="15.000000000000002" width="35.666666666666686" height="22.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="16"/>
+                                <color key="textColor" red="0.097512252630000004" green="0.42749580739999998" blue="0.2411263585" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mickel Khayat" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mp5-PH-3rk">
+                                <rect key="frame" x="29.999999999999993" y="41.666666666666664" width="110.33333333333331" height="22.666666666666664"/>
+                                <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total Amount" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zDc-xv-aKx">
+                                <rect key="frame" x="345.33333333333331" y="43.333333333333336" width="95.666666666666686" height="19.666666666666664"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="95.670000000000002" id="Y0e-Bg-dbp"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$5,000" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tSe-Be-Uwh">
+                                <rect key="frame" x="291" y="67" width="150" height="22.666666666666671"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="150" id="y83-yO-urZ"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-SemiBold" family="Poppins SemiBold" pointSize="16"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Includes change order" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Inc-Co-001">
+                                <rect key="frame" x="305.66666666666669" y="99.333333333333329" width="135.33333333333331" height="17"/>
+                                <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="12"/>
+                                <color key="textColor" red="0.42795485259999999" green="0.42795485259999999" blue="0.42795485259999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="May 4 , 2025" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Ir-Rx-48L">
+                                <rect key="frame" x="29.999999999999993" y="68.333333333333329" width="87.333333333333314" height="19.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                                <color key="textColor" red="0.42795485259999999" green="0.42795485259999999" blue="0.42795485259999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Phone Number: (214) 555-7090" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qdj-sO-h67">
+                                <rect key="frame" x="30" y="98" width="336" height="19.666666666666671"/>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                                <color key="textColor" red="0.42795485259999999" green="0.42795485259999999" blue="0.42795485259999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="End User" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Boa-ME-2cF">
+                                <rect key="frame" x="29.999999999999996" y="129.66666666666666" width="51.666666666666657" height="17"/>
+                                <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="12"/>
+                                <color key="textColor" red="0.15788123009999999" green="0.088013164699999993" blue="0.49658083920000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Up2-QU-W63">
+                                <rect key="frame" x="346" y="123.33333333333334" width="95" height="30"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="3 Invoices" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MhK-JV-2Wg">
+                                        <rect key="frame" x="0.0" y="0.0" width="65" height="30"/>
+                                        <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="13"/>
+                                        <color key="textColor" red="0.15788123009999999" green="0.088013164699999993" blue="0.49658083920000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="CyO-6q-MRg">
+                                        <rect key="frame" x="65" y="0.0" width="30" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="2h1-4Y-ATh"/>
+                                            <constraint firstAttribute="width" constant="30" id="4AD-Cg-yt3"/>
+                                        </constraints>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" image="infoCircle"/>
+                                        <connections>
+                                            <action selector="invoiceDetailBtnAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="cAB-VQ-5ko"/>
+                                        </connections>
+                                    </button>
+                                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z2B-5L-snf">
+                                        <rect key="frame" x="95" y="1" width="100" height="29"/>
+                                        <color key="backgroundColor" red="0.16078431372549018" green="0.0" blue="0.49803921568627452" alpha="1" colorSpace="calibratedRGB"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="26" id="YnR-8q-8dU"/>
+                                            <constraint firstAttribute="width" constant="100" id="ijh-Pn-sLB"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="12"/>
+                                        <inset key="titleEdgeInsets" minX="10" minY="0.0" maxX="10" maxY="0.0"/>
+                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                        <state key="normal" title="Mark as paid"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                                <real key="value" value="13"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </button>
+                                </subviews>
+                                <variation key="default">
+                                    <mask key="subviews">
+                                        <exclude reference="Z2B-5L-snf"/>
+                                    </mask>
+                                </variation>
+                            </stackView>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="41u-XG-YCJ">
+                                <rect key="frame" x="20" y="168.33333333333334" width="446" height="1"/>
+                                <color key="backgroundColor" red="0.92845708130000004" green="0.92845714089999998" blue="0.92845708130000004" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="1ao-fP-9WL"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="SSY-XC-9ax" firstAttribute="top" secondItem="6Qi-5h-H3u" secondAttribute="top" constant="15" id="1nj-ue-eyZ"/>
+                            <constraint firstItem="1Ir-Rx-48L" firstAttribute="top" secondItem="mp5-PH-3rk" secondAttribute="bottom" constant="4" id="4qp-4Y-ozd"/>
+                            <constraint firstItem="Up2-QU-W63" firstAttribute="trailing" secondItem="tSe-Be-Uwh" secondAttribute="trailing" id="5aW-bV-zZp"/>
+                            <constraint firstItem="mp5-PH-3rk" firstAttribute="top" secondItem="SSY-XC-9ax" secondAttribute="bottom" constant="4" id="6Wt-Of-jnx"/>
+                            <constraint firstItem="zDc-xv-aKx" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="mp5-PH-3rk" secondAttribute="trailing" constant="5" id="7Pb-kg-4vm"/>
+                            <constraint firstItem="Qdj-sO-h67" firstAttribute="top" secondItem="1Ir-Rx-48L" secondAttribute="bottom" constant="10" id="AxC-vr-o0W"/>
+                            <constraint firstItem="Boa-ME-2cF" firstAttribute="top" secondItem="Qdj-sO-h67" secondAttribute="bottom" constant="12" id="ByR-wT-gaU"/>
+                            <constraint firstAttribute="bottom" secondItem="41u-XG-YCJ" secondAttribute="bottom" id="EW2-Ci-xBq"/>
+                            <constraint firstItem="Inc-Co-001" firstAttribute="centerY" secondItem="Qdj-sO-h67" secondAttribute="centerY" id="Ek6-Jd-St6"/>
+                            <constraint firstItem="Boa-ME-2cF" firstAttribute="leading" secondItem="Qdj-sO-h67" secondAttribute="leading" id="G3e-YG-J8A"/>
+                            <constraint firstItem="zEe-8t-Tcq" firstAttribute="centerY" secondItem="SSY-XC-9ax" secondAttribute="centerY" id="I43-qp-fwq"/>
+                            <constraint firstItem="Inc-Co-001" firstAttribute="trailing" secondItem="tSe-Be-Uwh" secondAttribute="trailing" id="Inc-Co-011"/>
+                            <constraint firstItem="Qdj-sO-h67" firstAttribute="leading" secondItem="1Ir-Rx-48L" secondAttribute="leading" id="Kls-2K-rZT"/>
+                            <constraint firstItem="SSY-XC-9ax" firstAttribute="leading" secondItem="6Qi-5h-H3u" secondAttribute="leading" constant="30" id="M80-G6-O3E"/>
+                            <constraint firstAttribute="trailing" secondItem="41u-XG-YCJ" secondAttribute="trailing" id="Ojq-cV-Goi"/>
+                            <constraint firstAttribute="trailing" secondItem="zEe-8t-Tcq" secondAttribute="trailing" constant="25" id="PWb-E9-hOR"/>
+                            <constraint firstAttribute="trailing" secondItem="Qdj-sO-h67" secondAttribute="trailing" constant="100" id="Prf-N4-a3v"/>
+                            <constraint firstItem="zDc-xv-aKx" firstAttribute="centerY" secondItem="mp5-PH-3rk" secondAttribute="centerY" id="Vj0-PE-OWJ"/>
+                            <constraint firstItem="41u-XG-YCJ" firstAttribute="leading" secondItem="6Qi-5h-H3u" secondAttribute="leading" constant="20" id="X0I-sY-Lgm"/>
+                            <constraint firstItem="tSe-Be-Uwh" firstAttribute="centerY" secondItem="1Ir-Rx-48L" secondAttribute="centerY" id="ddM-kO-1VV"/>
+                            <constraint firstItem="zEe-8t-Tcq" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="SSY-XC-9ax" secondAttribute="trailing" constant="5" id="dmV-Ir-Ced"/>
+                            <constraint firstItem="1Ir-Rx-48L" firstAttribute="leading" secondItem="mp5-PH-3rk" secondAttribute="leading" id="fQs-bE-IWM"/>
+                            <constraint firstItem="Up2-QU-W63" firstAttribute="centerY" secondItem="Boa-ME-2cF" secondAttribute="centerY" priority="750" id="fgh-TU-1IS"/>
+                            <constraint firstItem="zDc-xv-aKx" firstAttribute="trailing" secondItem="zEe-8t-Tcq" secondAttribute="trailing" id="fnj-8D-BbS"/>
+                            <constraint firstItem="mp5-PH-3rk" firstAttribute="leading" secondItem="SSY-XC-9ax" secondAttribute="leading" id="k7W-cM-pn3"/>
+                            <constraint firstItem="41u-XG-YCJ" firstAttribute="top" secondItem="Up2-QU-W63" secondAttribute="bottom" constant="15" id="pM3-bj-XZV"/>
+                            <constraint firstItem="tSe-Be-Uwh" firstAttribute="trailing" secondItem="zDc-xv-aKx" secondAttribute="trailing" id="rlt-EH-2lq"/>
+                            <constraint firstItem="tSe-Be-Uwh" firstAttribute="leading" relation="greaterThanOrEqual" secondItem="1Ir-Rx-48L" secondAttribute="trailing" constant="5" id="toS-ZU-2Ju"/>
+                            <constraint firstItem="41u-XG-YCJ" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Boa-ME-2cF" secondAttribute="bottom" constant="15" id="uqB-rn-i1D"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="6Qi-5h-H3u" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="Bee-vg-Nrz"/>
+                    <constraint firstItem="6Qi-5h-H3u" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="K7b-B2-S2W"/>
+                    <constraint firstAttribute="bottom" relation="greaterThanOrEqual" secondItem="6Qi-5h-H3u" secondAttribute="bottom" id="fha-0x-xJ9"/>
+                    <constraint firstAttribute="trailing" secondItem="6Qi-5h-H3u" secondAttribute="trailing" id="j5m-AA-JdU"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="btnPay" destination="Z2B-5L-snf" id="WEo-I1-Tyw"/>
+                <outlet property="dateLbl" destination="1Ir-Rx-48L" id="k5G-pC-p2a"/>
+                <outlet property="enduserlbl" destination="Boa-ME-2cF" id="hUr-wr-y1R"/>
+                <outlet property="includesChangeOrderLbl" destination="Inc-Co-001" id="Inc-Co-0C1"/>
+                <outlet property="invoiceDetailBtn" destination="CyO-6q-MRg" id="VE7-NM-rKq"/>
+                <outlet property="invoicesStackView" destination="Up2-QU-W63" id="UVM-Dm-29J"/>
+                <outlet property="nameLbl" destination="mp5-PH-3rk" id="3af-mp-o9S"/>
+                <outlet property="paymentStatuslbl" destination="zEe-8t-Tcq" id="JuQ-36-gH9"/>
+                <outlet property="phoneNumberLbl" destination="Qdj-sO-h67" id="lxb-72-NLZ"/>
+                <outlet property="threeinvoicesLbl" destination="MhK-JV-2Wg" id="DAc-As-y5x"/>
+                <outlet property="totalAmountLbl" destination="tSe-Be-Uwh" id="FOe-Pt-3B6"/>
+                <outlet property="uniqueCodeLbl" destination="SSY-XC-9ax" id="LdY-by-2TD"/>
+            </connections>
+            <point key="canvasLocation" x="200" y="48.591549295774648"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="infoCircle" width="18" height="18"/>
+    </resources>
+</document>

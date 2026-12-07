@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina5_5" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
+                        <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="AppBackground" translatesAutoresizingMaskIntoConstraints="NO" id="vjp-GJ-KmB">
+                                <rect key="frame" x="0.0" y="0.0" width="414" height="736"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo" translatesAutoresizingMaskIntoConstraints="NO" id="TIS-yl-Hgq">
+                                <rect key="frame" x="110.66666666666669" y="251" width="193" height="234"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="234" id="CAP-yq-2m0"/>
+                                    <constraint firstAttribute="width" constant="193" id="lwT-gR-T15"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="vjp-GJ-KmB" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="2HP-lP-Sfz"/>
+                            <constraint firstItem="vjp-GJ-KmB" firstAttribute="bottom" secondItem="Ze5-6b-2t3" secondAttribute="bottom" id="3hP-p5-FKu"/>
+                            <constraint firstItem="TIS-yl-Hgq" firstAttribute="centerY" secondItem="vjp-GJ-KmB" secondAttribute="centerY" id="OP6-Qs-MnN"/>
+                            <constraint firstItem="TIS-yl-Hgq" firstAttribute="centerX" secondItem="vjp-GJ-KmB" secondAttribute="centerX" id="Vyr-h7-2i3"/>
+                            <constraint firstItem="vjp-GJ-KmB" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="foA-e4-fZ6"/>
+                            <constraint firstItem="vjp-GJ-KmB" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="uQt-6f-leG"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="53" y="375"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="AppBackground" width="440" height="960"/>
+        <image name="logo" width="193" height="234"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

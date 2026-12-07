@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="UploadImagesCVCell" id="gTV-IL-0wX" customClass="UploadImagesCVCell" customModule="ContractWriterUser" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="461" height="590"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="461" height="590"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="o6k-nm-hNg">
+                        <rect key="frame" x="0.0" y="5" width="461" height="580"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="furnitureImage" translatesAutoresizingMaskIntoConstraints="NO" id="sV8-TE-vTe">
+                                <rect key="frame" x="5" y="5" width="451" height="570"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                        <real key="value" value="13"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="sV8-TE-vTe" firstAttribute="leading" secondItem="o6k-nm-hNg" secondAttribute="leading" constant="5" id="6tu-QC-TWd"/>
+                            <constraint firstItem="sV8-TE-vTe" firstAttribute="top" secondItem="o6k-nm-hNg" secondAttribute="top" constant="5" id="SBt-B1-5Eq"/>
+                            <constraint firstAttribute="trailing" secondItem="sV8-TE-vTe" secondAttribute="trailing" constant="5" id="e1E-4l-cM1"/>
+                            <constraint firstAttribute="bottom" secondItem="sV8-TE-vTe" secondAttribute="bottom" constant="5" id="sK9-W8-HVz"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="o6k-nm-hNg" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="GE3-U0-6A2"/>
+                <constraint firstAttribute="trailing" secondItem="o6k-nm-hNg" secondAttribute="trailing" id="UZM-yt-Ki0"/>
+                <constraint firstAttribute="bottom" secondItem="o6k-nm-hNg" secondAttribute="bottom" constant="5" id="ZJY-3Y-o6A"/>
+                <constraint firstItem="o6k-nm-hNg" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="5" id="k93-fQ-Gmg"/>
+            </constraints>
+            <size key="customSize" width="461" height="590"/>
+            <connections>
+                <outlet property="addPhotoImage" destination="sV8-TE-vTe" id="BRe-n0-84G"/>
+            </connections>
+            <point key="canvasLocation" x="318.32061068702291" y="-54.225352112676056"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="furnitureImage" width="117" height="164.33332824707031"/>
+    </resources>
+</document>

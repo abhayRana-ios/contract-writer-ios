@@ -1,0 +1,5 @@
+#import <Foundation/Foundation.h>
+@interface PodsDummy_Pods_ContractWriterUser_ContractWriterUserUITests : NSObject
+@end
+@implementation PodsDummy_Pods_ContractWriterUser_ContractWriterUserUITests
+@end
